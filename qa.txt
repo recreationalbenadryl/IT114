@@ -1,0 +1,8 @@
+color; green
+pet; Biscuit
+birthday; March 14, 2005
+maiden name; Rivera
+best friend; Jordan
+food; sushi
+movie; Interstellar
+city; Newark
